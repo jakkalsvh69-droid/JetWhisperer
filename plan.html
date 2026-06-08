@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Your Trip — JetWhisperer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="plan-body">
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- SIDEBAR -->
+  <div id="sidebar">
+    <div class="logo">
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+        <rect x="1" y="1" width="42" height="42" rx="10" stroke="#C9A84C" stroke-width="1" fill="none"/>
+        <path d="M8 32 L16 24 L24 20 L32 12" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <path d="M28 10 L32 12 L30 16" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <circle cx="16" cy="24" r="2" fill="#C9A84C"/>
+        <circle cx="24" cy="20" r="2" fill="#C9A84C"/>
+        <circle cx="32" cy="12" r="2" fill="#C9A84C"/>
+      </svg>
+      <div class="logo-text">
+        <span class="logo-brand">JETWHISPERER</span>
+        <span class="logo-tagline">AI TRAVEL CONCIERGE</span>
+      </div>
+    </div>
+
+    <button class="btn-outline" style="width:100%; padding:10px; font-size:13px; margin-top:24px;">+ New Trip</button>
+
+    <div class="sidebar-label">RECENT TRIPS</div>
+
+    <div class="trip-item">
+      <span class="trip-icon">&#9992;&#65039;</span>
+      <span class="trip-name">Tokyo, Japan</span>
+      <span class="trip-date">Jun 2025</span>
+    </div>
+    <div class="trip-item">
+      <span class="trip-icon">&#9992;&#65039;</span>
+      <span class="trip-name">Bali, Indonesia</span>
+      <span class="trip-date">Aug 2025</span>
+    </div>
+    <div class="trip-item">
+      <span class="trip-icon">&#9992;&#65039;</span>
+      <span class="trip-name">Santorini, Greece</span>
+      <span class="trip-date">Sep 2025</span>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-avatar">JW</div>
+      <span class="sidebar-account">My Account</span>
+    </div>
+  </div>
+
+  <!-- MAIN AREA -->
+  <div id="main">
+    <div id="topbar">
+      <div class="dot"></div>
+      <span>Kai &middot; AI Travel Concierge</span>
+      <span class="settings-icon">&#9881;&#65039;</span>
+    </div>
+
+    <div id="messages">
+      <!-- Opening Kai message -->
+      <div class="msg-kai">
+        <div class="kai-avatar">
+          <svg width="20" height="20" viewBox="0 0 44 44" fill="none">
+            <rect x="1" y="1" width="42" height="42" rx="10" stroke="#C9A84C" stroke-width="1" fill="none"/>
+            <path d="M8 32 L16 24 L24 20 L32 12" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            <path d="M28 10 L32 12 L30 16" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            <circle cx="16" cy="24" r="2" fill="#C9A84C"/>
+            <circle cx="24" cy="20" r="2" fill="#C9A84C"/>
+            <circle cx="32" cy="12" r="2" fill="#C9A84C"/>
+          </svg>
+        </div>
+        <div class="kai-bubble">Welcome to JetWhisperer. I'm Kai, your personal travel concierge. &#127758;<br><br>I'll handle every detail of your trip — flights, hotels, day-by-day itineraries, restaurant picks, and hidden gems most travellers never find.<br><br>Where are you dreaming of going?</div>
+      </div>
+    </div>
+
+    <!-- Chips -->
+    <div id="chips">
+      <button class="chip">&#9992;&#65039; Luxury trip to Italy</button>
+      <button class="chip">&#127965;&#65039; Beach holiday under $2k</button>
+      <button class="chip">&#128506;&#65039; Family trip to Japan</button>
+      <button class="chip">&#127922; Surprise me!</button>
+    </div>
+
+    <!-- Input bar -->
+    <div id="input-bar">
+      <input type="text" id="chat-input" placeholder="Describe your dream trip to Kai..." autocomplete="off">
+      <button id="send-btn" aria-label="Send">&rarr;</button>
+    </div>
+  </div>
+
+  <!-- Bottom tabs (mobile only) -->
+  <div id="bottom-tabs">
+    <div class="tab active">
+      <span>&#127968;</span>
+      <span>Home</span>
+    </div>
+    <div class="tab">
+      <span>&#9992;&#65039;</span>
+      <span>Trips</span>
+    </div>
+    <div class="tab">
+      <span>&#128203;</span>
+      <span>Saved</span>
+    </div>
+    <div class="tab">
+      <span>&#128100;</span>
+      <span>Account</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JetWhisperer — AI Travel Concierge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="logo">
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+        <rect x="1" y="1" width="42" height="42" rx="10" stroke="#C9A84C" stroke-width="1" fill="none"/>
+        <path d="M8 32 L16 24 L24 20 L32 12" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <path d="M28 10 L32 12 L30 16" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <circle cx="16" cy="24" r="2" fill="#C9A84C"/>
+        <circle cx="24" cy="20" r="2" fill="#C9A84C"/>
+        <circle cx="32" cy="12" r="2" fill="#C9A84C"/>
+      </svg>
+      <div class="logo-text">
+        <span class="logo-brand">JETWHISPERER</span>
+        <span class="logo-tagline">AI TRAVEL CONCIERGE</span>
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#">Sign In</a>
+      </div>
+      <a href="plan.html" class="btn-gold nav-btn">Plan My Trip</a>
+    </div>
+
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-overlay">
+    <button class="mobile-overlay-close" aria-label="Close">&times;</button>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#">Sign In</a>
+    <a href="plan.html">Plan My Trip</a>
+  </div>
+
+  <main style="position:relative; z-index:1;">
+    <!-- HERO -->
+    <section id="hero">
+      <div class="glow-gold-1"></div>
+      <div class="glow-gold-2"></div>
+
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <div class="eyebrow-dot"></div>
+          <span>AI TRAVEL CONCIERGE</span>
+        </div>
+
+        <h1 class="hero-headline">
+          <span class="line-1">Travel Smarter.</span>
+          <span class="line-2">Live Better.</span>
+        </h1>
+
+        <p class="hero-sub">Your personal AI concierge plans every detail — flights, hotels, itineraries, and hidden gems — so you arrive perfectly prepared.</p>
+
+        <div class="hero-buttons">
+          <a href="plan.html" class="btn-gold">Start Planning for Free</a>
+          <a href="#how-it-works" class="btn-text">See how it works &darr;</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <p class="trust-number">10,000+</p>
+            <p class="trust-label">Trips Planned / AI-powered</p>
+          </div>
+          <div class="trust-item">
+            <p class="trust-number">150+</p>
+            <p class="trust-label">Destinations / Worldwide</p>
+          </div>
+          <div class="trust-item">
+            <p class="trust-number">Gemini AI</p>
+            <p class="trust-label">Powered by Google</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="card-header">
+            <div class="dot"></div>
+            <span>Kai is online</span>
+          </div>
+
+          <div class="card-messages">
+            <div class="card-msg">
+              <div class="msg-avatar">
+                <svg width="16" height="16" viewBox="0 0 44 44" fill="none">
+                  <rect x="1" y="1" width="42" height="42" rx="10" stroke="#C9A84C" stroke-width="1" fill="none"/>
+                  <path d="M8 32 L16 24 L24 20 L32 12" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                  <path d="M28 10 L32 12 L30 16" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                  <circle cx="16" cy="24" r="2" fill="#C9A84C"/>
+                  <circle cx="24" cy="20" r="2" fill="#C9A84C"/>
+                  <circle cx="32" cy="12" r="2" fill="#C9A84C"/>
+                </svg>
+              </div>
+              <div class="msg-bubble">Where are you dreaming of going? &#9992;&#65039;</div>
+            </div>
+
+            <div class="card-msg user">
+              <div class="msg-bubble">Plan me a luxury 7 days in Japan &#127471;&#127477;</div>
+            </div>
+
+            <div class="card-msg">
+              <div class="msg-avatar">
+                <svg width="16" height="16" viewBox="0 0 44 44" fill="none">
+                  <rect x="1" y="1" width="42" height="42" rx="10" stroke="#C9A84C" stroke-width="1" fill="none"/>
+                  <path d="M8 32 L16 24 L24 20 L32 12" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                  <path d="M28 10 L32 12 L30 16" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                  <circle cx="16" cy="24" r="2" fill="#C9A84C"/>
+                  <circle cx="24" cy="20" r="2" fill="#C9A84C"/>
+                  <circle cx="32" cy="12" r="2" fill="#C9A84C"/>
+                </svg>
+              </div>
+              <div class="msg-bubble">Perfect choice &#10024; I'll build your complete itinerary — flights from your city, ryokan hotels, and private experiences most tourists never find...</div>
+            </div>
+          </div>
+
+          <div class="card-chips">
+            <span class="chip">&#127471;&#127477; Japan</span>
+            <span class="chip">&#127470;&#127481; Italy</span>
+            <span class="chip">&#127567;&#65039; Maldives</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works">
+      <p class="section-eyebrow">THE PROCESS</p>
+      <h2 class="section-title">From idea to itinerary</h2>
+      <p class="section-sub-gold">in minutes, not hours</p>
+
+      <div class="steps">
+        <div class="steps-line"></div>
+
+        <div class="step fade-up">
+          <span class="step-num">01</span>
+          <div class="step-icon">&#9992;&#65039;</div>
+          <h3>Describe your trip</h3>
+          <p>Tell Kai your destination, budget, and travel style in plain conversation.</p>
+        </div>
+
+        <div class="step fade-up">
+          <span class="step-num">02</span>
+          <div class="step-icon">&#128172;</div>
+          <h3>Kai asks smart questions</h3>
+          <p>No forms. Kai gathers what it needs naturally, like a real concierge would.</p>
+        </div>
+
+        <div class="step fade-up">
+          <span class="step-num">03</span>
+          <div class="step-icon">&#128203;</div>
+          <h3>Get your full plan</h3>
+          <p>Flights, hotels, itinerary, restaurants, and a budget breakdown — all in one place.</p>
+        </div>
+
+        <div class="step fade-up">
+          <span class="step-num">04</span>
+          <div class="step-icon">&#127919;</div>
+          <h3>Book with confidence</h3>
+          <p>Direct links to book every recommendation instantly and confidently.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <p class="section-eyebrow">WHAT KAI PLANS</p>
+      <h2 class="section-title">Everything your trip needs</h2>
+      <p class="section-sub">One conversation. Every detail handled.</p>
+
+      <div class="features-grid">
+        <div class="feature-card fade-up">
+          <div class="feature-icon">&#9992;&#65039;</div>
+          <h3>Flights</h3>
+          <p>Live prices from every major airline with smart comparisons and AI explanations so you always choose right.</p>
+          <div class="feature-accent"></div>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon">&#127968;</div>
+          <h3>Hotels</h3>
+          <p>From boutique hideaways to five-star resorts — every recommendation explained and curated for your style.</p>
+          <div class="feature-accent"></div>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon">&#129518;</div>
+          <h3>Activities</h3>
+          <p>Private tours, hidden gems, and experiences the guidebooks miss — personalised for how you travel.</p>
+          <div class="feature-accent"></div>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon">&#128663;</div>
+          <h3>Car Rentals</h3>
+          <p>Best rates from top providers matched to your destination, group size, and trip type.</p>
+          <div class="feature-accent"></div>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon">&#128506;&#65039;</div>
+          <h3>Itineraries</h3>
+          <p>Hour-by-hour day plans that account for travel time, opening hours, and your natural pace.</p>
+          <div class="feature-accent"></div>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="feature-icon">&#127860;</div>
+          <h3>Restaurants</h3>
+          <p>From street food to Michelin stars — always the right table for the right moment.</p>
+          <div class="feature-accent"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section id="destinations">
+      <p class="section-eyebrow">EXPLORE</p>
+      <h2 class="section-title">Where will you go next?</h2>
+
+      <div class="destinations-scroll">
+        <div class="dest-card">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <p class="dest-country">Indonesia</p>
+            <h3 class="dest-name">Bali</h3>
+            <p class="dest-tagline">Where jungle meets paradise</p>
+          </div>
+        </div>
+
+        <div class="dest-card">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Tokyo">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <p class="dest-country">Japan</p>
+            <h3 class="dest-name">Tokyo</h3>
+            <p class="dest-tagline">Ancient tradition, electric future</p>
+          </div>
+        </div>
+
+        <div class="dest-card">
+          <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80" alt="Maldives">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <p class="dest-country">Maldives</p>
+            <h3 class="dest-name">Maldives</h3>
+            <p class="dest-tagline">Overwater bliss, infinite blue</p>
+          </div>
+        </div>
+
+        <div class="dest-card">
+          <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80" alt="Santorini">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <p class="dest-country">Greece</p>
+            <h3 class="dest-name">Santorini</h3>
+            <p class="dest-tagline">Whitewashed dreams above the sea</p>
+          </div>
+        </div>
+
+        <div class="dest-card">
+          <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80" alt="Phuket">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <p class="dest-country">Thailand</p>
+            <h3 class="dest-name">Phuket</h3>
+            <p class="dest-tagline">Temples, beaches, street food heaven</p>
+          </div>
+        </div>
+
+        <div class="dest-card">
+          <img src="https://images.unsplash.com/photo-1531168556467-80aace0d0144?w=600&q=80" alt="Reykjavik">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <p class="dest-country">Iceland</p>
+            <h3 class="dest-name">Reykjavik</h3>
+            <p class="dest-tagline">Fire, ice, and northern lights</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="destinations-link">
+        <a>Explore all destinations &rarr;</a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <h2 class="section-title">Trusted by travellers worldwide</h2>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-up">
+          <div class="quote-mark">&ldquo;</div>
+          <div class="stars">
+            <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+          </div>
+          <blockquote>Kai planned our entire honeymoon in Greece in under 10 minutes. Better than any travel agent we have ever used.</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">SM</div>
+            <div class="author-info">
+              <h4>Sarah M.</h4>
+              <p>London, UK</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up">
+          <div class="quote-mark">&ldquo;</div>
+          <div class="stars">
+            <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+          </div>
+          <blockquote>I had $3,000 and wanted to take my kids somewhere unforgettable. Kai found us a perfect week in Thailand.</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">JR</div>
+            <div class="author-info">
+              <h4>James R.</h4>
+              <p>Sydney, Australia</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up">
+          <div class="quote-mark">&ldquo;</div>
+          <div class="stars">
+            <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+          </div>
+          <blockquote>Every detail was covered — flights, hotels, restaurants, even tips on avoiding crowds. I just had to show up.</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">PK</div>
+            <div class="author-info">
+              <h4>Priya K.</h4>
+              <p>Toronto, Canada</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta">
+      <div class="cta-glow"></div>
+      <div class="cta-content">
+        <h2>
+          <span class="cta-line-1">Your next adventure</span>
+          <span class="cta-line-2">starts with a conversation.</span>
+        </h2>
+        <p>Tell Kai where you want to go.</p>
+        <a href="plan.html" class="btn-gold">Start Planning for Free</a>
+        <p class="cta-fine">Free to use &middot; No signup required &middot; Powered by Gemini AI</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-main">
+      <div class="logo">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+          <rect x="1" y="1" width="42" height="42" rx="10" stroke="#C9A84C" stroke-width="1" fill="none"/>
+          <path d="M8 32 L16 24 L24 20 L32 12" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <path d="M28 10 L32 12 L30 16" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <circle cx="16" cy="24" r="2" fill="#C9A84C"/>
+          <circle cx="24" cy="20" r="2" fill="#C9A84C"/>
+          <circle cx="32" cy="12" r="2" fill="#C9A84C"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-brand">JETWHISPERER</span>
+          <span class="logo-tagline">AI TRAVEL CONCIERGE</span>
+        </div>
+      </div>
+
+      <span class="footer-tagline">Plan less. Travel more.</span>
+
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 JetWhisperer. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
